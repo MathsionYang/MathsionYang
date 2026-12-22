@@ -1,3 +1,7 @@
+| [GitWork · MathsionYang](https://gitwork.dev/mathsionyang) | [XERJ Corpus Hub · MathsionYang](https://hub.xerj.org/contributors/MathsionYang) |
+| --- | --- |
+| [![GitWork 个人主页网页截图](assets/gitwork-profile.png)](https://gitwork.dev/mathsionyang) | [![XERJ 贡献者主页网页截图](assets/xerj-profile.png)](https://hub.xerj.org/contributors/MathsionYang) |
+
 [![MathsionYang —— 把 AI 能力做成可复用、可调用、可验证的系统](https://raw.githubusercontent.com/MathsionYang/MathsionYang/main/assets/banner.svg)](https://github.com/MathsionYang)
 
 **在武汉写 C++ 和 GIS，近两年把力气挪到 Skill / MCP / Agent 的工程化上。**
@@ -68,7 +72,7 @@
 ## 📚 长期在做的事
 
 - **能力工程化**：专家经验封成 Skill，外部工具封成 MCP，再把两者编排成能自证的 Agent。
-- **写成中文**：《AI 能力工程：从 Skill、MCP 到 Agent》系列，[开源在 GitHub](https://github.com/MathsionYang/ai-capability-engineering)，也在 [CSDN](https://blog.csdn.net/sinat_28228747?type=blog) 与 [掘金](https://juejin.cn/user/3647513603343131/posts) 连载。
+- **写成中文**：[《AI 能力工程：从 Skill、MCP 到 Agent》](https://mathsionyang.github.io/ai-capability-engineering/)系列，[开源在 GitHub](https://github.com/MathsionYang/ai-capability-engineering)，也在 [CSDN](https://blog.csdn.net/sinat_28228747?type=blog) 与 [掘金](https://juejin.cn/user/3647513603343131/posts) 连载。
 - **在 GIS × Agent 的交集上做实验**：地图学与地理信息系统硕士出身，想让空间数据的取数、质检、出图也能被 Agent 稳稳接管。
 
 **Engineering the capability layer.** Expert know-how into Skills, external tools into MCP servers, then both of them orchestrated into Agents that can prove their own work. Written up as an open Chinese book series, with side experiments where GIS meets agents.
